@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رسالة عيد ميلاد 💖</title>
+<style>
+  body {
+    background: linear-gradient(#ffdde1, #ee9ca7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    color: #c2185b;
+    overflow: hidden;
+  }
+  h1 {
+    font-size: 1.8em;
+    margin-bottom: 30px;
+    line-height: 1.4em;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #f48fb1;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+    z-index: 1;
+  }
+  button:hover {
+    background-color: #f06292;
+  }
+
+  /* البالونات والقلوب */
+  .balloon, .heart {
+    position: absolute;
+    bottom: -100px;
+    font-size: 2em;
+    animation: float 8s linear infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0) rotate(0deg); opacity:1; }
+    50% { opacity:0.8; }
+    100% { transform: translateY(-120vh) rotate(360deg); opacity:0; }
+  }
+</style>
+</head>
+<body>
+
+<h1 id="message">اليوم مش نهار عادي…
+اليوم تولّد الإنسان اللي يملأ حياتي حبًّا ودفئًا، ووجوده يخلي كل يوم أجمل.
+من أوّل لحظة عرفتك،
+عرفت اللي إنت مش حبيبي كهو…
+إنت أقرب إنسان لقلبي،
+صديق، أخ، وكل شيء في حياتي.
+إنت الأمان،
+والسعادة،
+والروح اللي تكمل أيامي من غير ما تحس.
+نحبك تعرف قدّاش نحب كل حاجة تحبها:
+شغفك بالرياضة 🏋️‍♂️ اللي يعكس قوّة إرادتك،
+حبك للأكل الصحي 🥗 اللي يبيّن اهتمامك بنفسك،
+وعالمك الجميل مع قططك
+Moon, Sam, Lili و Lisa 🐱💛.
+كل لحظة معاك،
+حتى أبسط التفاصيل،
+تولّي ذكرى ما تتنساش.
+اليوم، في عيد ميلادك،
+نحب نقلك قدّاش محلاها حياتك،
+ونجاحاتك،
+وقلبك الكبير.
+إنت مش حبيبي كهو…
+إنت كل شيء جميل في حياتي،
+وسبب فرحتي 💖</h1>
+
+<button onclick="changeMessage()">إضغط هنا</button>
+
+<!-- البالونات والقلوب -->
+<div class="balloon" style="left:10%;">🎈</div>
+<div class="balloon" style="left:30%;">🎈</div>
+<div class="balloon" style="left:50%;">🎈</div>
+<div class="balloon" style="left:70%;">🎈</div>
+<div class="balloon" style="left:90%;">🎈</div>
+
+<div class="heart" style="left:20%;">❤️</div>
+<div class="heart" style="left:40%;">❤️</div>
+<div class="heart" style="left:60%;">❤️</div>
+<div class="heart" style="left:80%;">❤️</div>
+
+<script>
+function changeMessage() {
+  document.getElementById('message').innerText = "عيد ميلاد سعيد يا أغلى ما عندي 🎂🌹";
+}
+</script>
+
+</body>
+  </html>
